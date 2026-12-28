@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coach Backups</title>
+<meta name="description" content="Coach Backups saves encrypted database backups for the Coach app to its owner's Google Drive.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Coach Backups</h1>
+<p>Coach Backups is a private tool that saves encrypted backups of the database behind Coach, a personal tracking app, to the owner's Google Drive.</p>
+
+<h2>What it does</h2>
+<ul>
+<li>Makes a copy of the Coach database and encrypts it on the Coach server.</li>
+<li>Uploads the encrypted file to Google Drive.</li>
+<li>Downloads that file again to check that it uploaded correctly.</li>
+</ul>
+
+<h2>Who it is for</h2>
+<p>It is run by Ben Roebuck, the developer of Coach, to protect the app’s data. It is not offered to the public, and Coach users are never asked to connect a Google account to it.</p>
+
+<h2>Google Drive access</h2>
+<p>The tool asks for one Google permission, <code>drive.file</code>. This lets it work only with files it created itself or that were specifically opened with it. It cannot see anything else in the Drive.</p>
+<p>The <a href="privacy.html">privacy policy</a> explains how data is handled.</p>
+</main>
+<footer><a href="privacy.html">Privacy policy</a> · <a href="https://github.com/BenRoebuck94/BenRoebuck94.github.io/issues">Contact</a></footer>
+</body>
+</html>
